@@ -35,3 +35,4 @@ Interrupting, Favoritism (2026-11-26, scheduled 09:00 and 19:30 Dubai; built 11-
 Ghosting, Office Politics (2026-11-27, scheduled 09:00 and 19:30 Dubai; built 11-26 because 11-26 slots were already filled)
 Meetings, Last-Minute Changes (2026-11-28, scheduled 09:00 and 19:30 Dubai; built 11-27 because 11-27 slots were already filled)
 Information Hoarding, Cliques (2026-11-29, scheduled 09:00 and 19:30 Dubai; built 11-28 because 11-28 slots were already filled)
+Defensiveness, CC'ing the Boss (2026-11-30, scheduled 09:00 and 19:30 Dubai; built 11-29 because 11-29 slots were already filled)
