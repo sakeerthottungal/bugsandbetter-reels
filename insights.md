@@ -242,3 +242,11 @@ Bottom 3: Multitasking 0/113 (3.7s watch), Overpromising 1/110 (weakest watch 3.
 Winners share: people-tension workplace topics with a 4-6 word "X is not Y" hook, a concrete "It has..." list and "Send this to someone who..." CTA; self-help topics stay weak.
 Rules applied: (1) interpersonal-friction topics a viewer can tag a coworker for (Defensiveness, CC'ing the Boss), "But" line <=8 words; (2) "Send this to someone who..." CTA naming one specific habit, ~32 words, ~6.5-6.9s reel.
 CRITICAL: Metricool "account limit" still blocking all posts 11-15 09:00 to 11-28 19:30 (28 ERROR). 11-29 and 11-30 pairs PENDING and will likely fail; limit probably resets 1 Dec. 7 reels published in November inside the 14-day window.
+
+## 2026-11-30 (14-day analytics, 5 reels with data, published 11-16 to 11-20)
+Top 3 by (shares+saves)/reach: Complaining 2/105 (1.9%, 130 views, 4.9s), GTS 6 1/102 (1.0%, 161 views, 4.7s), Micromanaging 1/193 (264 views, best 4.9s watch). Blame 1/195 has 262 views.
+Bottom 3: Multitasking 0/113 (3.7s watch), Blame 1/195 (0.5%), Micromanaging 1/193 (0.5% despite top views). Retention column still empty; shares 0 on all 5. Same dataset for 10 days: nothing published since 11-20.
+November total from analytics: ~35 reels published (11-01 to 11-20), above the 20/month free cap; Metricool has blocked every post since (30 ERROR). December count: 0.
+Winners share: people-tension workplace topics with a short "X is not Y" hook, concrete "It has..." list and "Send this to someone who..." CTA; self-help topics stay weak.
+Rules applied: (1) workplace-trust topics a viewer can tag a coworker or boss for (Moving the Goalposts, Hiding Mistakes), "But" line <=6 words; (2) "Send this to someone who..." CTA naming one concrete habit, ~30 words, ~6.4-6.5s reel.
+Cap plan: with ~20 posts/month, 2 a day runs out by ~Dec 10; consider 1 reel/day or pausing the PM slot once 18 are used.
