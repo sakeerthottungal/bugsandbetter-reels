@@ -250,3 +250,10 @@ November total from analytics: ~35 reels published (11-01 to 11-20), above the 2
 Winners share: people-tension workplace topics with a short "X is not Y" hook, concrete "It has..." list and "Send this to someone who..." CTA; self-help topics stay weak.
 Rules applied: (1) workplace-trust topics a viewer can tag a coworker or boss for (Moving the Goalposts, Hiding Mistakes), "But" line <=6 words; (2) "Send this to someone who..." CTA naming one concrete habit, ~30 words, ~6.4-6.5s reel.
 Cap plan: with ~20 posts/month, 2 a day runs out by ~Dec 10; consider 1 reel/day or pausing the PM slot once 18 are used.
+
+## 2026-12-01 (14-day analytics, 3 reels with data, published 11-17 to 11-20)
+Top 3 by (shares+saves)/reach: Complaining 2/105 (1.9%, 130 views, 4.9s watch), GTS 6 1/102 (1.0%, 161 views, 4.7s), Blame 1/195 (0.5%, best views 262, 4.1s). Only 3 reels remain in the window, so top 3 = bottom 3; weakest is Blame by rate.
+Retention column still empty; shares 0 on all. Nothing published since 11-20 19:33: all posts 11-20 to 11-30 hit "account limit" (ERROR). 12-01 pair is PENDING: first real test of whether the monthly limit reset today.
+Winners share: people-tension workplace topics, short "X is not Y" hook, concrete "It has..." list, "Send this to someone who..." CTA.
+Rules applied: (1) ownership/engagement friction a viewer can tag a coworker for (Not My Job, Quiet Quitting), "But" line <=7 words; (2) "Send this to someone who..." CTA naming one concrete habit, ~30 words, 6.5-7.2s reel.
+Cap plan: December count 0 published so far. With 2/day the ~20 free-plan posts run out around Dec 10-11; consider 1 reel/day or upgrading.
