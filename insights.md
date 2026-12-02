@@ -257,3 +257,10 @@ Retention column still empty; shares 0 on all. Nothing published since 11-20 19:
 Winners share: people-tension workplace topics, short "X is not Y" hook, concrete "It has..." list, "Send this to someone who..." CTA.
 Rules applied: (1) ownership/engagement friction a viewer can tag a coworker for (Not My Job, Quiet Quitting), "But" line <=7 words; (2) "Send this to someone who..." CTA naming one concrete habit, ~30 words, 6.5-7.2s reel.
 Cap plan: December count 0 published so far. With 2/day the ~20 free-plan posts run out around Dec 10-11; consider 1 reel/day or upgrading.
+
+## 2026-12-02 (14-day analytics, 3 reels with data: GTS 6 11-20, Moving the Goalposts + Hiding Mistakes 12-01)
+Metricool posting WORKS again: both 12-01 reels published (limit reset). Hiding Mistakes 184 views/146 reach, 0 saves, 0 shares, 4.4s watch (<24h old, incomplete). Moving the Goalposts 149/133, 1 save, 3.1s watch. GTS 6 161/102, 1 save, 4.7s.
+Top 3 by (shares+saves)/reach: Goalposts 0.75%, GTS 6 0.98% (1 save/102), Hiding Mistakes 0%. Only 3 reels in window, so top 3 = bottom 3; best views: Hiding Mistakes 184, best watch 4.7s GTS 6. Retention column still empty; shares 0 on all.
+Takeaway: "X is not Y" workplace hooks reach ~130-150 people but get ~3-4.5s watch: viewers drop before the action line. Shorter, concrete hook phrase helps.
+Rules applied today: (1) everyday work pressure topics (Everything Urgent, Dumping Work at 5 PM) with a first line viewers can picture instantly (quoted phrase / clock time); (2) "Send this to someone who..." CTA, ~30 words, ~6.5s reel.
+Cap plan: December published so far: 2 (12-01). Pending: 12-02 x2, 12-03 x2 -> 6 of ~20. At 2/day the cap runs out around 12-10; consider 1 reel/day.

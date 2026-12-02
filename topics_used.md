@@ -38,3 +38,4 @@ Information Hoarding, Cliques (2026-11-29, scheduled 09:00 and 19:30 Dubai; buil
 Defensiveness, CC'ing the Boss (2026-11-30, scheduled 09:00 and 19:30 Dubai; built 11-29 because 11-29 slots were already filled)
 Moving the Goalposts, Hiding Mistakes (2026-12-01, scheduled 09:00 and 19:30 Dubai; built 11-30 because 11-30 slots were already filled)
 Not My Job, Quiet Quitting (2026-12-02, scheduled 09:00 and 19:30 Dubai; built 12-01 because 12-01 slots were already filled)
+Everything Urgent / Unclear Priorities, Dumping Work at 5 PM (2026-12-03, scheduled 09:00 and 19:30 Dubai; built 12-02 because 12-02 slots were already filled)
