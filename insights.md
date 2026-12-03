@@ -264,3 +264,10 @@ Top 3 by (shares+saves)/reach: Goalposts 0.75%, GTS 6 0.98% (1 save/102), Hiding
 Takeaway: "X is not Y" workplace hooks reach ~130-150 people but get ~3-4.5s watch: viewers drop before the action line. Shorter, concrete hook phrase helps.
 Rules applied today: (1) everyday work pressure topics (Everything Urgent, Dumping Work at 5 PM) with a first line viewers can picture instantly (quoted phrase / clock time); (2) "Send this to someone who..." CTA, ~30 words, ~6.5s reel.
 Cap plan: December published so far: 2 (12-01). Pending: 12-02 x2, 12-03 x2 -> 6 of ~20. At 2/day the cap runs out around 12-10; consider 1 reel/day.
+
+## 2026-12-03 (14-day analytics, 5 reels with data; built for 12-04)
+Top 3 by (shares+saves)/reach: GTS 6 1/102 (0.98%, 161 views, 4.7s), Quiet Quitting 1/107 (0.93%, 134 views, 3.5s, <24h old), Moving the Goalposts 1/133 (0.75%, 149 views, 3.1s).
+Bottom 3: Not My Job 0/122 (155 views, 4.6s), Hiding Mistakes 0/146 (best views 184, 4.4s), Goalposts (lowest watch 3.1s, lowest nonzero rate). Retention column still empty; shares 0 on all 5. Sample is very small, differences are 1 save.
+Common to the better ones: GTS 6 is off-niche; among workplace reels the quoted phrase "Not my job" held attention (4.6s) versus 3.1-3.5s for abstract -ing hooks; "X is not Y" workplace hooks get 107-146 reach.
+Rules applied today: (1) hook is a quoted phrase people hear at work ("We're family", "My door's open"); (2) one short, blunt, concrete "But" line (<=8 words), ~31 words, ~6.4-6.7s.
+Cap plan: December published: 4 (12-01, 12-02). Pending 12-03 x2 and 12-04 x2 -> 8 of ~20. At 2/day the cap runs out around 12-10.
