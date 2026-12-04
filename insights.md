@@ -271,3 +271,11 @@ Bottom 3: Not My Job 0/122 (155 views, 4.6s), Hiding Mistakes 0/146 (best views 
 Common to the better ones: GTS 6 is off-niche; among workplace reels the quoted phrase "Not my job" held attention (4.6s) versus 3.1-3.5s for abstract -ing hooks; "X is not Y" workplace hooks get 107-146 reach.
 Rules applied today: (1) hook is a quoted phrase people hear at work ("We're family", "My door's open"); (2) one short, blunt, concrete "But" line (<=8 words), ~31 words, ~6.4-6.7s.
 Cap plan: December published: 4 (12-01, 12-02). Pending 12-03 x2 and 12-04 x2 -> 8 of ~20. At 2/day the cap runs out around 12-10.
+
+## 2026-12-04 (14-day analytics, 7 reels with data: GTS 6 11-20 + 12-01 to 12-03; built for 12-05)
+Top 3 by (shares+saves)/reach: GTS 6 1/102 (0.98%, 161 views, 4.7s), Quiet Quitting 1/111 (0.90%, 139 views, 3.5s), Moving the Goalposts 1/133 (0.75%, 150 views, 3.1s).
+Bottom 3 (0 saves/shares, ranked by views): Everything Urgent 0/112 (144 views, 4.1s), Not My Job 0/124 (158, 4.6s), Hiding Mistakes 0/147 (185, 4.4s).
+Best views and watch: Dumping Work at 5 PM (193 views, 128 reach, 5.3s, <24h old, 0 saves/shares). Retention column empty; shares 0 on all 7. Rate differences are a single save, so treat as weak evidence.
+Common to the better ones: save leaders are mixed; for attention, a concrete moment the viewer can picture (5 PM) clearly beat the abstract "Everything is urgent" (5.3s vs 4.1s).
+Rules applied today: (1) hook is a specific moment at work ("Can we talk?" text, call on a day off); (2) short blunt "But" line (<=8 words), ~33 words, ~6.5s reel.
+Cap plan: December published: 6; pending 12-04 x2 and 12-05 x2 -> 10 of 20. At 2/day the 20th post is 12-10 PM; posts from 12-11 would fail.
