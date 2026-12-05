@@ -41,3 +41,4 @@ Not My Job, Quiet Quitting (2026-12-02, scheduled 09:00 and 19:30 Dubai; built 1
 Everything Urgent / Unclear Priorities, Dumping Work at 5 PM (2026-12-03, scheduled 09:00 and 19:30 Dubai; built 12-02 because 12-02 slots were already filled)
 We're a Family (workplace), Open Door Policy (2026-12-04, scheduled 09:00 and 19:30 Dubai; built 12-03 because 12-03 slots were already filled)
 Vague "Can We Talk?" Messages, Calls on Days Off (2026-12-05, scheduled 09:00 and 19:30 Dubai; built 12-04 because 12-04 slots were already filled)
+Leave Requests Left Pending, Working Lunch (2026-12-06, scheduled 09:00 and 19:30 Dubai; built 12-05 because 12-05 slots were already filled)

@@ -279,3 +279,11 @@ Best views and watch: Dumping Work at 5 PM (193 views, 128 reach, 5.3s, <24h old
 Common to the better ones: save leaders are mixed; for attention, a concrete moment the viewer can picture (5 PM) clearly beat the abstract "Everything is urgent" (5.3s vs 4.1s).
 Rules applied today: (1) hook is a specific moment at work ("Can we talk?" text, call on a day off); (2) short blunt "But" line (<=8 words), ~33 words, ~6.5s reel.
 Cap plan: December published: 6; pending 12-04 x2 and 12-05 x2 -> 10 of 20. At 2/day the 20th post is 12-10 PM; posts from 12-11 would fail.
+
+## 2026-12-05 (14-day analytics, 8 reels with data, 12-01 to 12-04; built for 12-06)
+Breakout: Dumping Work at 5 PM 1425 views, 982 reach, 5 saves, 1 share, 5.1s watch (about 7x the others).
+Top 3 by (shares+saves)/reach: Open Door 1/100 (1.0%, 123 views, 3.6s, <24h old), Quiet Quitting 1/111 (0.9%), Goalposts 1/133 (0.75%). Dumping at 5 PM is 6/982 (0.61%) but by far the most saves+shares in total, so treat it as the real winner.
+Bottom 3 (zero saves/shares, lowest views): Everything Urgent 144 views/4.1s, Not My Job 158/4.6s, We're Family 163/5.0s. Retention column still empty.
+Winner has: a concrete clock moment, something a boss/coworker does to you, send-to-that-person CTA, ~6.5s.
+Rules applied today: (1) a concrete, picturable work moment with a cost to the person on the receiving end (leave request on read, working lunch); (2) CTA names the one person doing that exact act, <40 words.
+Cap plan: December published: 8; pending 12-05 x2 and 12-06 x2 -> 12 of 20. At 2/day the 20th is 12-10 PM; posts from 12-11 would likely fail.
