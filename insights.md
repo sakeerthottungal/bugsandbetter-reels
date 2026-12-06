@@ -287,3 +287,10 @@ Bottom 3 (zero saves/shares, lowest views): Everything Urgent 144 views/4.1s, No
 Winner has: a concrete clock moment, something a boss/coworker does to you, send-to-that-person CTA, ~6.5s.
 Rules applied today: (1) a concrete, picturable work moment with a cost to the person on the receiving end (leave request on read, working lunch); (2) CTA names the one person doing that exact act, <40 words.
 Cap plan: December published: 8; pending 12-05 x2 and 12-06 x2 -> 12 of 20. At 2/day the 20th is 12-10 PM; posts from 12-11 would likely fail.
+
+## 2026-12-06 (14-day analytics, 10 reels with data, 12-01 to 12-05; built for 12-07)
+Top 3 by (shares+saves)/reach: Open Door 1/104 (0.96%, 128 views, 3.6s), Quiet Quitting 1/111 (0.90%, 139, 3.5s), Moving the Goalposts 1/133 (0.75%, 150, 3.1s). Real winner by volume: Dumping at 5 PM 6/985 (1427 views, 5 saves, 1 share, 5.1s).
+Bottom 3 (0 saves/shares, lowest views): Can We Talk 143 (4.6s), Everything Urgent 145 (4.1s), Not My Job 158 (4.6s). Day-Off Calls (<48h) has the best watch time, 5.4s, 162 views. Retention column still empty.
+Winners share: 5 PM = a clock time + something done to the viewer + send-to-that-person CTA, ~6.5s. Rates among the rest differ by one save: weak evidence.
+Rules applied today: (1) hook carries a time or an exact phrase from a boss that costs the viewer (rota at 10 PM, "raise later"); (2) CTA names the person doing that exact act, <40 words.
+Cap plan: December published: 10; pending 12-06 x2 and 12-07 x2 -> 14 of 20. At 2/day the 20th is 12-10 PM; posts from 12-11 would likely fail.
