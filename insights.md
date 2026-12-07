@@ -294,3 +294,10 @@ Bottom 3 (0 saves/shares, lowest views): Can We Talk 143 (4.6s), Everything Urge
 Winners share: 5 PM = a clock time + something done to the viewer + send-to-that-person CTA, ~6.5s. Rates among the rest differ by one save: weak evidence.
 Rules applied today: (1) hook carries a time or an exact phrase from a boss that costs the viewer (rota at 10 PM, "raise later"); (2) CTA names the person doing that exact act, <40 words.
 Cap plan: December published: 10; pending 12-06 x2 and 12-07 x2 -> 14 of 20. At 2/day the 20th is 12-10 PM; posts from 12-11 would likely fail.
+
+## 2026-12-07 (14-day analytics, 12 reels with data, 12-01 to 12-06; built for 12-08)
+Top 3 by (shares+saves)/reach: Dumping at 5 PM 6/987 (0.61%, 1427 views, 5 saves, 1 share, 5.1s), Open Door 1/104 (0.96%, 128 views, 3.6s), Quiet Quitting 1/111 (0.90%, 139 views, 3.5s). Dumping at 5 PM remains the only breakout by volume.
+Bottom 3 (0 saves/shares, lowest views): Can We Talk 143 (4.6s), Everything Urgent 145 (4.1s), Leave Request 145 (4.3s). Best watch: Day-Off Calls 5.3s, We're Family 5.0s. Retention column empty; shares 0 on all but one.
+Winners share: a clock time + something done TO the viewer + CTA naming that exact person. Typical reach stays ~100-150 for the rest.
+Rules applied today: (1) hook = a phrase or moment with a cost to the viewer ("Learn it on your own time", surprise review); (2) one-line honest "But" (<=8 words), CTA names the exact act, 35-38 words, 6.4-7.4s.
+Cap plan: December published: 12 (12-01 to 12-06). Pending 12-07 x2 + 12-08 x2 -> 16 of 20. 12-09 AM/PM fill 18; 20th is 12-10 PM; from 12-11 posts likely fail unless the plan changes.
