@@ -44,3 +44,4 @@ Vague "Can We Talk?" Messages, Calls on Days Off (2026-12-05, scheduled 09:00 an
 Leave Requests Left Pending, Working Lunch (2026-12-06, scheduled 09:00 and 19:30 Dubai; built 12-05 because 12-05 slots were already filled)
 Rota Sent Late at Night, Raise Talk Postponed (2026-12-07, scheduled 09:00 and 19:30 Dubai; built 12-06 because 12-06 slots were already filled)
 Surprise Review Feedback, Learning on Your Own Time (2026-12-08, scheduled 09:00 and 19:30 Dubai; built 12-07 because 12-07 slots were already filled)
+Leaving on Time, Cancelled One-on-Ones (2026-12-09, scheduled 09:00 and 19:30 Dubai; built 12-08 because 12-08 slots were already filled)

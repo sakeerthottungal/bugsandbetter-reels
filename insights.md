@@ -301,3 +301,10 @@ Bottom 3 (0 saves/shares, lowest views): Can We Talk 143 (4.6s), Everything Urge
 Winners share: a clock time + something done TO the viewer + CTA naming that exact person. Typical reach stays ~100-150 for the rest.
 Rules applied today: (1) hook = a phrase or moment with a cost to the viewer ("Learn it on your own time", surprise review); (2) one-line honest "But" (<=8 words), CTA names the exact act, 35-38 words, 6.4-7.4s.
 Cap plan: December published: 12 (12-01 to 12-06). Pending 12-07 x2 + 12-08 x2 -> 16 of 20. 12-09 AM/PM fill 18; 20th is 12-10 PM; from 12-11 posts likely fail unless the plan changes.
+
+## 2026-12-08 (14-day analytics, 14 reels with data, 12-01 to 12-07; built for 12-09)
+Top 3 by (shares+saves)/reach: Open Door 1/104 (0.96%, 128 views, 3.6s), Quiet Quitting 1/111 (0.90%, 139 views, 3.5s), Working Lunch 1/121 (0.83%, 167 views, 4.6s). Real winner by volume: Dumping at 5 PM 6/987 (0.61%, 1428 views, 5 saves, 1 share, 5.1s).
+Bottom 3 (0 saves/shares, lowest views, older posts only): Can We Talk 143 (4.6s), Everything Urgent 145 (4.1s), Leave Request 145 (4.3s). Rota (129 views, <24h) and Raise Later (<24h) not judged yet. Retention column empty.
+Winners share: an everyday work moment done TO the viewer; the breakout adds a clock time. All reels ran ~6.5-7.5s, so length is not the difference. Rates differ by a single save: weak evidence.
+Rules applied today: (1) AM hook uses a clock time at the end of the workday ("Leaving at 6"); (2) PM hook is a concrete thing a manager does to you (cancelled 1:1), CTA names that exact person. 36 and 33 words, 7.0s and 6.5s.
+Cap plan: December published: 14 (12-01 to 12-07). Pending 12-08 x2 + 12-09 x2 -> 18 of 20. Only 12-10 x2 left; from 12-11 posts likely fail unless the plan changes or posting drops.
