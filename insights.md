@@ -308,3 +308,10 @@ Bottom 3 (0 saves/shares, lowest views, older posts only): Can We Talk 143 (4.6s
 Winners share: an everyday work moment done TO the viewer; the breakout adds a clock time. All reels ran ~6.5-7.5s, so length is not the difference. Rates differ by a single save: weak evidence.
 Rules applied today: (1) AM hook uses a clock time at the end of the workday ("Leaving at 6"); (2) PM hook is a concrete thing a manager does to you (cancelled 1:1), CTA names that exact person. 36 and 33 words, 7.0s and 6.5s.
 Cap plan: December published: 14 (12-01 to 12-07). Pending 12-08 x2 + 12-09 x2 -> 18 of 20. Only 12-10 x2 left; from 12-11 posts likely fail unless the plan changes or posting drops.
+
+## 2026-12-09 (14-day analytics, 16 reels with data, 12-01 to 12-08; built for 12-10)
+Top 3 by (shares+saves)/reach: Open Door 1/104 (0.96%, 128 views, 3.6s), Quiet Quitting 1/111 (0.90%, 139 views, 3.5s), Working Lunch 1/121 (0.83%, 167 views, 4.6s). Real winner by volume: Dumping at 5 PM 6/987 (0.61%, 1428 views, 5 saves, 1 share, 5.1s).
+Bottom 3 (0 saves/shares, lowest views, posts over 24h old): Rota at 10 PM 133 (3.7s), Can We Talk 143 (4.6s), Everything Urgent / Leave Request tied at 145 (4.1s / 4.3s). Surprise Review (70 views, <24h) not judged yet. Retention column empty.
+Winners share: an everyday work moment done TO the viewer. Longest watch times: Day-Off Calls 5.3s, Dumping 5.1s, Raise Later 5.0s, We're Family 5.0s; three of these four involve a line people hear at work. Lengths are all ~6.5-7.5s. Rates differ by a single save: weak evidence.
+Rules applied: (1) both hooks are quoted lines said to the viewer ("We're hiring soon", "You're so good at it"); (2) the cost is the viewer's own time or pay, and the CTA names the person it happens to or who says it. 39 and 35 words, 7.4s and 6.7s.
+Cap plan: December published: 16 (12-01 to 12-08). Pending 12-09 x2 + 12-10 x2 -> 20 of 20. From 12-11 posts will likely fail unless the plan is upgraded or posting waits for January.
