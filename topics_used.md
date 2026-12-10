@@ -46,3 +46,4 @@ Rota Sent Late at Night, Raise Talk Postponed (2026-12-07, scheduled 09:00 and 1
 Surprise Review Feedback, Learning on Your Own Time (2026-12-08, scheduled 09:00 and 19:30 Dubai; built 12-07 because 12-07 slots were already filled)
 Leaving on Time, Cancelled One-on-Ones (2026-12-09, scheduled 09:00 and 19:30 Dubai; built 12-08 because 12-08 slots were already filled)
 Covering a Vacant Role ("We're Hiring Soon"), Extra Work for the Reliable One (2026-12-10, scheduled 09:00 and 19:30 Dubai; built 12-09 because 12-09 slots were already filled)
+Sunday Night Dread, First Day Alone (Onboarding) (2026-12-11, scheduled 09:00 and 19:30 Dubai; built 12-10 because 12-10 slots were already filled)

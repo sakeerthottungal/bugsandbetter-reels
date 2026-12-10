@@ -315,3 +315,10 @@ Bottom 3 (0 saves/shares, lowest views, posts over 24h old): Rota at 10 PM 133 (
 Winners share: an everyday work moment done TO the viewer. Longest watch times: Day-Off Calls 5.3s, Dumping 5.1s, Raise Later 5.0s, We're Family 5.0s; three of these four involve a line people hear at work. Lengths are all ~6.5-7.5s. Rates differ by a single save: weak evidence.
 Rules applied: (1) both hooks are quoted lines said to the viewer ("We're hiring soon", "You're so good at it"); (2) the cost is the viewer's own time or pay, and the CTA names the person it happens to or who says it. 39 and 35 words, 7.4s and 6.7s.
 Cap plan: December published: 16 (12-01 to 12-08). Pending 12-09 x2 + 12-10 x2 -> 20 of 20. From 12-11 posts will likely fail unless the plan is upgraded or posting waits for January.
+
+## 2026-12-10 (14-day analytics, 18 reels with data, 12-01 to 12-09; built for 12-11)
+Top 3 by (shares+saves)/reach: Open Door 1/104 (0.96%, 128 views, 3.6s), Quiet Quitting 1/111 (0.90%), Working Lunch 1/121 (0.83%). Real winner by volume: Dumping at 5 PM 6/987 (1428 views, 5 saves, 1 share, 5.1s).
+Newest reels (<48h) lead the rest on reach/watch: Cancelled 1:1 264 views, 193 reach, 4.8s; Leaving at 6 209 views, 145 reach, 5.8s (best watch of all). Bottom 3 (0 saves/shares, lowest views, >24h): Surprise Review 110 views/3.7s, Rota at 10 PM 134/3.6s, Learn On Your Own Time 154/4.4s. Retention column still empty; shares ~0 everywhere except Dumping.
+Winners share: an everyday moment at work done TO the viewer, with a clear time or setting. Abstract or policy-style hooks lose.
+Rules applied today: (1) hooks are a felt moment (Sunday night, first day) not a policy; (2) one short honest "But" line, CTA names a specific person. 34 words each, 7.5s and 6.9s.
+Cap plan: December published/pending is 20 of 20 after 12-10 PM. These 12-11 posts will likely fail on the free-plan cap unless the plan changed; error reported if so.
