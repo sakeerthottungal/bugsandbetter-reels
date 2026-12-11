@@ -322,3 +322,10 @@ Newest reels (<48h) lead the rest on reach/watch: Cancelled 1:1 264 views, 193 r
 Winners share: an everyday moment at work done TO the viewer, with a clear time or setting. Abstract or policy-style hooks lose.
 Rules applied today: (1) hooks are a felt moment (Sunday night, first day) not a policy; (2) one short honest "But" line, CTA names a specific person. 34 words each, 7.5s and 6.9s.
 Cap plan: December published/pending is 20 of 20 after 12-10 PM. These 12-11 posts will likely fail on the free-plan cap unless the plan changed; error reported if so.
+
+## 2026-12-11 (14-day analytics, 20 reels with data, 12-01 to 12-10; built for 12-12)
+Top 3 by (shares+saves)/reach: Open Door 1/104 (0.96%, 128 views, 3.6s), Quiet Quitting 1/111 (0.90%), Working Lunch 1/121 (0.83%). Real winner by volume: Dumping at 5 PM 6/987 (1428 views, 5 saves, 1 share, 5.1s). Next best: Cancelled 1:1 571 views, 417 reach, 1 save, 4.7s.
+Bottom 3 (0 saves/shares, lowest views, >24h): Surprise Review 110 views/3.7s, Everything Urgent 145/4.1s, Rota at 10 PM 134/3.6s. 12-10 posts (Hiring Soon 140, Extra Work 144) are <24h, not judged. Retention column still empty.
+Winners share: a concrete moment done TO the viewer by a boss, with a clear time or setting. Two clear breakouts out of 20; everything else sits at ~100-150 reach.
+Rules applied today: (1) hooks are a moment with a time or setting (hallway, Friday pizza); (2) the "But" line stays under 7 words and the CTA names the person doing it. 35 and 36 words, 6.5s and 6.9s.
+Cap plan: December is at 20 of 20 after 12-11 PM. These 12-12 posts will likely fail on the free-plan cap; error reported if so.
