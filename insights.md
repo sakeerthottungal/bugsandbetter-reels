@@ -329,3 +329,10 @@ Bottom 3 (0 saves/shares, lowest views, >24h): Surprise Review 110 views/3.7s, E
 Winners share: a concrete moment done TO the viewer by a boss, with a clear time or setting. Two clear breakouts out of 20; everything else sits at ~100-150 reach.
 Rules applied today: (1) hooks are a moment with a time or setting (hallway, Friday pizza); (2) the "But" line stays under 7 words and the CTA names the person doing it. 35 and 36 words, 6.5s and 6.9s.
 Cap plan: December is at 20 of 20 after 12-11 PM. These 12-12 posts will likely fail on the free-plan cap; error reported if so.
+
+## 2026-12-12 (14-day analytics, 20 reels with data, 12-01 to 12-10; built for 12-13)
+Top 3 by (shares+saves)/reach: Extra Work ("so good at it") 1/102 (0.98%, 145 views, 4.9s), Open Door 1/104 (0.96%, 128 views, 3.6s), Quiet Quitting 1/111 (0.90%, 139 views, 3.5s). Real winner by volume: Dumping at 5 PM 6/987 (1428 views, 5 saves, 1 share, 5.1s). Next: Cancelled 1:1 572 views, 419 reach, 1 save.
+Bottom 3 (0 saves/shares, lowest views, >24h): Surprise Review 110 views/3.7s, Rota at 10 PM 134/3.6s, Hiring Soon 140/4.5s. Retention column still empty. Best watch time: Leaving at 6, 5.7s.
+Winners share: a quoted line or clock time, done TO the viewer by a boss. All ~6.5-7.5s. Rate differences are one save: weak evidence.
+Rules applied today: (1) hooks are a quoted boss line, one with a clock time ("Any update?" at 11 PM, "Are you really sick?"); (2) "But" line <=8 words, CTA names the person saying it. 37 and 38 words, 6.9s and 7.2s.
+PUBLISHING BLOCKED: 12-11 AM and PM failed with "You have reached your Metricool account limit" (20 published 12-01 to 12-10). 12-12 and 12-13 will likely fail too unless the plan is upgraded. Don't count 12-11+ reels as published when reading analytics.

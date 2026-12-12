@@ -48,3 +48,4 @@ Leaving on Time, Cancelled One-on-Ones (2026-12-09, scheduled 09:00 and 19:30 Du
 Covering a Vacant Role ("We're Hiring Soon"), Extra Work for the Reliable One (2026-12-10, scheduled 09:00 and 19:30 Dubai; built 12-09 because 12-09 slots were already filled)
 Sunday Night Dread, First Day Alone (Onboarding) (2026-12-11, scheduled 09:00 and 19:30 Dubai; built 12-10 because 12-10 slots were already filled)
 Being Told in the Hallway (Last to Know), Pizza Instead of Appreciation (2026-12-12, scheduled 09:00 and 19:30 Dubai; built 12-11 because 12-11 slots were already filled)
+Late-Night "Any Update?" Messages, Doubting a Sick Day (2026-12-13, scheduled 09:00 and 19:30 Dubai; built 12-12 because 12-12 slots were already filled)
