@@ -336,3 +336,11 @@ Bottom 3 (0 saves/shares, lowest views, >24h): Surprise Review 110 views/3.7s, R
 Winners share: a quoted line or clock time, done TO the viewer by a boss. All ~6.5-7.5s. Rate differences are one save: weak evidence.
 Rules applied today: (1) hooks are a quoted boss line, one with a clock time ("Any update?" at 11 PM, "Are you really sick?"); (2) "But" line <=8 words, CTA names the person saying it. 37 and 38 words, 6.9s and 7.2s.
 PUBLISHING BLOCKED: 12-11 AM and PM failed with "You have reached your Metricool account limit" (20 published 12-01 to 12-10). 12-12 and 12-13 will likely fail too unless the plan is upgraded. Don't count 12-11+ reels as published when reading analytics.
+
+## 2026-12-13 (14-day analytics, 20 reels with data, 12-01 to 12-10; built for 12-14)
+No new published reels since yesterday (12-11 and 12-12 failed on the plan limit).
+Top 3 by (shares+saves)/reach: Extra Work 1/102 (0.98%, 145 views, 4.9s), Open Door 1/104 (0.96%, 128 views, 3.6s), Quiet Quitting 1/111 (0.90%, 139 views, 3.5s). By volume: Dumping at 5 PM 6/987 (1428 views, 5.1s), Cancelled 1:1 573 views/420 reach.
+Bottom 3 (0 saves/shares, >24h): Surprise Review 110 views/3.7s, Rota at 10 PM 134/3.6s, Hiring Soon 140/4.5s. Retention column empty.
+Winners share: a concrete moment a boss does to the viewer, ~6.5-7.5s. Rate differences are one save: weak evidence.
+Rules applied today: (1) hooks are one visible boss action (asking to move approved leave; correcting someone in front of everyone); (2) quote 35-37 words, "But" line 5 words, CTA names the person doing it.
+Still blocked: 12-11 and 12-12 (4 posts) show ERROR "You have reached your Metricool account limit". 12-13 and 12-14 will likely fail too. Post by hand from reels/ or upgrade.
