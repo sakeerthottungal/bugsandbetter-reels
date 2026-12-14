@@ -50,3 +50,4 @@ Sunday Night Dread, First Day Alone (Onboarding) (2026-12-11, scheduled 09:00 an
 Being Told in the Hallway (Last to Know), Pizza Instead of Appreciation (2026-12-12, scheduled 09:00 and 19:30 Dubai; built 12-11 because 12-11 slots were already filled)
 Late-Night "Any Update?" Messages, Doubting a Sick Day (2026-12-13, scheduled 09:00 and 19:30 Dubai; built 12-12 because 12-12 slots were already filled)
 Cancelling Approved Leave, Public Correction (2026-12-14, scheduled 09:00 and 19:30 Dubai; built 12-13 because 12-13 slots were already filled)
+Silently Redoing Someone's Work, Asking for Ideas and Not Replying (2026-12-15, scheduled 09:00 and 19:30 Dubai; built 12-14 because 12-14 slots were already filled)
