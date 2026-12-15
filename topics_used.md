@@ -51,3 +51,4 @@ Being Told in the Hallway (Last to Know), Pizza Instead of Appreciation (2026-12
 Late-Night "Any Update?" Messages, Doubting a Sick Day (2026-12-13, scheduled 09:00 and 19:30 Dubai; built 12-12 because 12-12 slots were already filled)
 Cancelling Approved Leave, Public Correction (2026-12-14, scheduled 09:00 and 19:30 Dubai; built 12-13 because 12-13 slots were already filled)
 Silently Redoing Someone's Work, Asking for Ideas and Not Replying (2026-12-15, scheduled 09:00 and 19:30 Dubai; built 12-14 because 12-14 slots were already filled)
+Making Do With Broken Tools ("Just Manage"), Deadlines Promised Without Asking You (2026-12-16, scheduled 09:00 and 19:30 Dubai; built 12-15 because 12-15 slots were already filled)
