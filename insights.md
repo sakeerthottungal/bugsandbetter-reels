@@ -359,3 +359,11 @@ Bottom 3 (0 saves/shares, lowest views): Surprise Review 110/3.7s, Rota at 10 PM
 Winners share: an everyday moment done TO the viewer by a boss, ~6.5-7.5s. Rate differences are one save: weak evidence.
 Rules applied today: (1) both hooks are quoted boss lines, one with a named day ("I promised them Friday"); (2) 36 words each, "But" line <=6 words, CTA names the person saying it. 7.0s and 6.7s.
 Still blocked: 8 posts 12-11 to 12-14 show ERROR "You have reached your Metricool account limit".
+
+## 2026-12-16 (14-day analytics, 18 reels with data, 12-02 to 12-10; built for 12-17)
+No new published reels since 12-10 (plan limit), so this is the same data as before minus 12-01.
+Top 3 by (shares+saves)/reach: Extra Work 1/103 (0.97%, 146 views, 4.9s), Open Door 1/104 (0.96%, 128 views, 3.6s), Quiet Quitting 1/111 (0.90%, 139 views, 3.5s). By volume: Dumping at 5 PM 6/987 (1428 views, 5.1s), Cancelled 1:1 573/420.
+Bottom 3 (0 saves/shares, lowest views): Surprise Review 110/3.7s, Rota at 10 PM 134/3.6s, Hiring Soon 141/4.5s. Retention column empty. Best watch: Leaving at 6, 222 views, 5.7s.
+Winners share: an everyday moment done TO the viewer by a boss, ~6.5-7.5s. Rate differences are one save: weak evidence.
+Rules applied today: (1) both hooks are quoted boss lines ("We can't lose you here", "Be grateful you have a job"); (2) 37 words each, "But" line <=6 words, CTA names the person saying it. 6.9s and 6.7s.
+Still blocked: 10 posts 12-11 to 12-15 show ERROR "You have reached your Metricool account limit".
