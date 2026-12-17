@@ -53,3 +53,4 @@ Cancelling Approved Leave, Public Correction (2026-12-14, scheduled 09:00 and 19
 Silently Redoing Someone's Work, Asking for Ideas and Not Replying (2026-12-15, scheduled 09:00 and 19:30 Dubai; built 12-14 because 12-14 slots were already filled)
 Making Do With Broken Tools ("Just Manage"), Deadlines Promised Without Asking You (2026-12-16, scheduled 09:00 and 19:30 Dubai; built 12-15 because 12-15 slots were already filled)
 Kept in Role Because You're Too Useful ("We Can't Lose You Here"), "Be Grateful You Have a Job" (2026-12-17, scheduled 09:00 and 19:30 Dubai; built 12-16 because 12-16 slots were already filled)
+Use It or Lose It Leave, Going Cold After a Resignation (2026-12-18, scheduled 09:00 and 19:30 Dubai; built 12-17 because 12-17 slots were already filled)
