@@ -375,3 +375,10 @@ Bottom 3 (0 saves/shares, lowest views): Surprise Review 110/3.7s, Rota at 10 PM
 Winners share: an everyday moment done TO the viewer by a boss or workplace, ~6.5-7.5s. Rate differences are one save: weak evidence.
 Rules applied today: (1) hooks are a moment people will recognise now (year-end "use it or lose it" leave; going cold after a resignation); (2) 37 and 36 words, "But" line 6 words, CTA names the person doing it. 6.5s and 6.7s.
 Still blocked: all 12 posts 12-11 to 12-16 show ERROR "You have reached your Metricool account limit". 12-17 and 12-18 will likely fail too.
+
+## 2026-12-18 (14-day analytics, 14 reels with data, 12-04 to 12-10; built for 12-19)
+No new published reels since 12-10 (plan limit), so no new evidence; 14 of the last 16 scheduled posts (12-11 to 12-17) show ERROR "account limit".
+Top 3 by (shares+saves)/reach: Extra Work 1/103 (0.97%, 146 views, 4.9s), Open Door 1/104 (0.96%, 128 views, 3.6s), Working Lunch 1/121 (0.83%, 167 views, 4.6s). By volume: Cancelled 1:1 573 views/420 reach, 4.7s.
+Bottom 3 (0 saves/shares, lowest views): Surprise Review 110/3.7s, Rota at 10 PM 134/3.6s, Hiring Soon 141/4.5s. Retention column empty. Best watch: Leaving at 6, 222 views, 5.7s.
+Winners share: an everyday moment done TO the viewer by a boss or workplace, ~6.5-7.5s. Rate differences are one save: weak evidence.
+Rules applied today: (1) hooks are quoted/recognisable work moments ("Per my last email", meeting with no agenda); (2) 36 and 37 words, "But" line <=7 words, CTA names the person doing it. 6.9s each.
