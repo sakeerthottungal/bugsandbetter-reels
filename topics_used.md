@@ -55,3 +55,4 @@ Making Do With Broken Tools ("Just Manage"), Deadlines Promised Without Asking Y
 Kept in Role Because You're Too Useful ("We Can't Lose You Here"), "Be Grateful You Have a Job" (2026-12-17, scheduled 09:00 and 19:30 Dubai; built 12-16 because 12-16 slots were already filled)
 Use It or Lose It Leave, Going Cold After a Resignation (2026-12-18, scheduled 09:00 and 19:30 Dubai; built 12-17 because 12-17 slots were already filled)
 "Per My Last Email" Passive-Aggression, Meetings With No Agenda (2026-12-19, scheduled 09:00 and 19:30 Dubai; built 12-18 because 12-18 slots were already filled)
+Idea Repeated by Someone Else, "We Are Like a Family" Culture (2026-12-20, scheduled 09:00 and 19:30 Dubai; built 12-19 because 12-19 slots were already filled)

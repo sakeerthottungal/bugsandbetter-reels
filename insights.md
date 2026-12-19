@@ -382,3 +382,10 @@ Top 3 by (shares+saves)/reach: Extra Work 1/103 (0.97%, 146 views, 4.9s), Open D
 Bottom 3 (0 saves/shares, lowest views): Surprise Review 110/3.7s, Rota at 10 PM 134/3.6s, Hiring Soon 141/4.5s. Retention column empty. Best watch: Leaving at 6, 222 views, 5.7s.
 Winners share: an everyday moment done TO the viewer by a boss or workplace, ~6.5-7.5s. Rate differences are one save: weak evidence.
 Rules applied today: (1) hooks are quoted/recognisable work moments ("Per my last email", meeting with no agenda); (2) 36 and 37 words, "But" line <=7 words, CTA names the person doing it. 6.9s each.
+
+## 2026-12-19 (14-day analytics, 12 reels with data, 12-05 to 12-10; built for 12-20)
+No new published reels since 12-10 (plan limit), so no new evidence. 12-19 posts (2) are PENDING, not errored yet.
+Top 3 by (shares+saves)/reach: Extra Work 1/103 (0.97%, 146 views, 4.9s), Working Lunch 1/121 (0.83%, 167 views, 4.6s), Cancelled 1:1 1/420 (0.24%, 573 views, 4.7s). 
+Bottom 3 (0 saves/shares, lowest views): Surprise Review 110/3.7s, Rota at 10 PM 134/3.6s, Hiring Soon 141/4.5s. Retention column empty. Best watch: Leaving at 6, 5.7s.
+Winners share: an everyday moment done TO the viewer by a boss or workplace, ~6.5-7.5s. Rate differences are one save: weak evidence.
+Rules applied today: (1) hooks are recognisable pay/credit moments ("Promotion without a raise", an idea repeated by someone else); (2) ~36 words each, "But" line <=7 words, CTA names the person doing it.
