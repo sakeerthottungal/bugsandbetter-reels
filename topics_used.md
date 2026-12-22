@@ -58,3 +58,4 @@ Use It or Lose It Leave, Going Cold After a Resignation (2026-12-18, scheduled 0
 Idea Repeated by Someone Else, "We Are Like a Family" Culture (2026-12-20, scheduled 09:00 and 19:30 Dubai; built 12-19 because 12-19 slots were already filled)
 Verbal Agreements ("We Discussed It Verbally"), Late Salary (2026-12-21, scheduled 09:00 and 19:30 Dubai; built 12-20 because 12-20 slots were already filled)
 "We've Always Done It This Way", Same People Covering Every Holiday (2026-12-22, scheduled 09:00 and 19:30 Dubai; built 12-21 because 12-21 slots were already filled)
+"Maybe Next Quarter" (Promised Bonus Never Paid), New Rule Announced by Email Without a Reason (2026-12-23, scheduled 09:00 and 19:30 Dubai; built 12-22 because 12-22 slots were already filled)

@@ -403,3 +403,10 @@ Top 3 by (shares+saves)/reach: Extra Work 1/103 (0.97%, 146 views, 4.9s), Cancel
 Bottom 3 (0 saves/shares, lowest views): Surprise Review 110/3.7s, Rota at 10 PM 134/3.6s, Hiring Soon 141/4.5s. Retention column empty.
 Winners share: an everyday moment done TO the viewer by a boss or workplace, ~6.5-7.5s. Rate differences are one save: weak evidence.
 Rules applied today: (1) hooks are moments people will recognise now ("We've always done it this way", holiday cover in Christmas week); (2) 35 and 37 words, "But" line <=5 words, CTA names a specific person. 6.2s and 6.7s.
+
+## 2026-12-22 (14-day analytics, 6 reels with data, 12-08 to 12-10; built for 12-23)
+No new published reels since 12-10 (Metricool plan cap), so no new evidence. 22 of 26 scheduled posts 12-10 to 12-22 show ERROR "account limit"; 12-22 posts (2) are PENDING.
+Top 3 by (shares+saves)/reach: Extra Work 1/103 (0.97%, 146 views, 4.9s), Cancelled 1:1 1/420 (0.24%, 573 views, 4.7s), then none with a save: Leaving at 6 leads the rest (222 views, 5.7s).
+Bottom 3 (0 saves/shares, lowest views): Surprise Review 110/3.7s, Hiring Soon 141/4.5s, Learn On Your Own Time 156/4.5s. Retention column empty.
+Winners share: an everyday moment done TO the viewer by a boss or workplace, ~6.5-7.5s. One-save differences: weak evidence.
+Rules applied today: (1) hooks are recognisable pay/rule moments ("Maybe next quarter", a new rule by email); (2) 40 words each, "But" line <=6 words, CTA names a specific person. 7.5s and 7.4s.
