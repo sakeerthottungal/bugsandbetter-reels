@@ -417,3 +417,9 @@ Top by (shares+saves)/reach: Extra Work 1/103 (0.97%, 146 views, 4.9s), Cancelle
 Bottom (0 saves/shares, lowest views): Hiring Soon 141/4.5s, Extra Work-type reach ~100. Retention column empty.
 Winners share: an everyday moment done TO the viewer by a boss or workplace, ~6.5-7.5s. One-save differences: weak evidence.
 Rules applied today: (1) hooks are recognisable moments ("Just stay back today", back-to-back meetings); (2) 40 and 36 words, "But" line <=6 words in pm, CTA names a specific person. 7.4s and 7.2s.
+
+## 2026-12-24 (14-day analytics, 2 reels with data, both 12-10; built for 12-25)
+No new published reels since 12-10 (Metricool plan cap, "account limit"), so no new evidence. Of 48 posts in Dec: 20 PUBLISHED, 26 ERROR, 2 PENDING (12-24). 20 published = free-plan monthly cap.
+Top by (shares+saves)/reach: Extra Work 1/103 (0.97%, 146 views, 4.9s). Hiring Soon 0/109 (141 views, 4.5s). Retention column empty.
+Winners share: an everyday moment done TO the viewer by a boss or workplace, ~6.5-7.5s. One-save differences: weak evidence.
+Rules applied today: (1) hooks are recognisable moments ("Let's circle back", returning from leave); (2) 37 and 38 words, "But" line <=6 words, CTA names a specific person. 7.0s and 6.9s.
