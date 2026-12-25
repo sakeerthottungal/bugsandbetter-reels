@@ -423,3 +423,10 @@ No new published reels since 12-10 (Metricool plan cap, "account limit"), so no 
 Top by (shares+saves)/reach: Extra Work 1/103 (0.97%, 146 views, 4.9s). Hiring Soon 0/109 (141 views, 4.5s). Retention column empty.
 Winners share: an everyday moment done TO the viewer by a boss or workplace, ~6.5-7.5s. One-save differences: weak evidence.
 Rules applied today: (1) hooks are recognisable moments ("Let's circle back", returning from leave); (2) 37 and 38 words, "But" line <=6 words, CTA names a specific person. 7.0s and 6.9s.
+
+## 2026-12-25 (14-day window empty; 30-day window 20 reels, 12-01 to 12-10; built for 12-26)
+Last 14 days returned no rows: no reel published since 12-10 (Metricool account limit, free-plan cap of 20 published posts/month reached). 12-24 posts show ERROR "account limit"; 12-25 posts (2) PENDING.
+NEW from 30-day view: "Dumping work at 5 PM" (12-03 pm) is the clear winner: 1,428 views, 987 reach, 5 saves + 1 share (0.61%), 5.1s avg watch. All others 110-573 views. (Earlier 14-day entries missed it.)
+Next best by (shares+saves)/reach: Extra Work 1/103, Cancelled 1:1 1/420 (573 views). Bottom (0 saves/shares, lowest views): Surprise Review 110, Rota at 10 PM 134, Moving Goalposts 150/3.2s. Retention column empty.
+Winner trait: a specific end-of-day moment where a boss hands the viewer something at the wrong time, CTA names that boss ("quick task right before you log off"). Likely partly an outlier push, so weak evidence.
+Rules applied today: (1) hooks are a precise bad-timing moment (invite five minutes before, weekend "check your mail"); (2) 41 words each, "But" line <=6 words, CTA names the person doing it. 7.4s and 7.5s.
