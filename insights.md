@@ -430,3 +430,9 @@ NEW from 30-day view: "Dumping work at 5 PM" (12-03 pm) is the clear winner: 1,4
 Next best by (shares+saves)/reach: Extra Work 1/103, Cancelled 1:1 1/420 (573 views). Bottom (0 saves/shares, lowest views): Surprise Review 110, Rota at 10 PM 134, Moving Goalposts 150/3.2s. Retention column empty.
 Winner trait: a specific end-of-day moment where a boss hands the viewer something at the wrong time, CTA names that boss ("quick task right before you log off"). Likely partly an outlier push, so weak evidence.
 Rules applied today: (1) hooks are a precise bad-timing moment (invite five minutes before, weekend "check your mail"); (2) 41 words each, "But" line <=6 words, CTA names the person doing it. 7.4s and 7.5s.
+
+## 2026-12-26 (14-day window empty; 30-day window 20 reels, 12-01 to 12-10; built for 12-27)
+Last 14 days returned no rows: no reel published since 12-10 (Metricool free-plan cap of 20 published posts/month reached; 30 posts ERROR "account limit"). 12-26 posts (2) PENDING, so today's batch is built for 12-27.
+No new evidence. Still the clear winner: "Dumping work at 5 PM" (1,428 views, 987 reach, 5 saves + 1 share, 5.1s). Next: Extra Work 1/103 (146 views), Cancelled 1:1 1/420 (573 views). Bottom: Surprise Review 110, Rota at 10 PM 134, Hiring Soon 141. Retention column empty.
+Winner trait: a specific moment where a boss hands the viewer something at the wrong time or on the wrong terms; CTA names that boss. Weak evidence (one outlier).
+Rules applied today: (1) hooks are a precise "done to you" moment (a title with no pay, "other duties as assigned"); (2) 36 and 37 words, "But" line <=5 words, CTA names the person doing it. 6.9s and 6.7s.
