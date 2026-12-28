@@ -64,3 +64,4 @@ Verbal Agreements ("We Discussed It Verbally"), Late Salary (2026-12-21, schedul
 Meeting Invite Five Minutes Before, Weekend "Check Your Mail" (2026-12-26, scheduled 09:00 and 19:30 Dubai; built 12-25 because 12-25 slots were already filled)
 New Title Without a Raise (Promotion in Name Only), "Other Duties as Assigned" (2026-12-27, scheduled 09:00 and 19:30 Dubai; built 12-26 because 12-26 slots were already filled)
 Probation Extended Without Feedback, Training Cancelled for "We Are Busy" (2026-12-28, scheduled 09:00 and 19:30 Dubai; built 12-27 because 12-27 slots were already filled)
+"Do More With Less" (Budget Cuts), Sudden Office Mandate Without a Reason (2026-12-29, scheduled 09:00 and 19:30 Dubai; built 12-28 because 12-28 slots were already filled)
