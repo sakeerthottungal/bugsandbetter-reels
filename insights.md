@@ -447,3 +447,9 @@ Rules applied today: (1) hooks are a precise "done to you" moment (probation ext
 Top by (shares+saves)/reach: "Dumping work at 5 PM" (1,428 views, 987 reach, 5 saves + 1 share, 5.1s). Next: Extra Work 1/103 (146 views), Cancelled 1:1 1/420 (573 views). Bottom (0 saves/shares, lowest views): Surprise Review 110, Rota at 10 PM 134, Hiring Soon 141. Retention column empty.
 Winner trait: a specific moment where a boss hands the viewer something at the wrong time or on the wrong terms; CTA names that boss. Weak evidence (one outlier).
 Rules applied today: (1) hooks are a precise "done to you" moment ("do more with less", a sudden office mandate); (2) 38 and 33 words, "But" line <=5 words, CTA names the person doing it. 7.2s and 6.4s.
+
+## 2026-12-29 (14-day window empty; 30-day window 20 reels, 12-01 to 12-10; built for 12-30)
+No reel published since 12-10 (Metricool free-plan cap of 20 published posts/month reached; 36 posts ERROR "account limit"). 12-29 posts (2) PENDING, so today's batch is built for 12-30. No new evidence.
+Top by (shares+saves)/reach: "Dumping work at 5 PM" (1,428 views, 987 reach, 5 saves + 1 share, 5.1s). Next: Extra Work 1/103 (146 views), Cancelled 1:1 1/420 (573 views). Bottom (0 saves/shares, lowest views): Surprise Review 110, Rota at 10 PM 134, Hiring Soon 141. Retention column empty.
+Winner trait: a specific moment where a boss hands the viewer something at the wrong time or on the wrong terms; CTA names that person. Weak evidence (one outlier).
+Rules applied today: (1) hooks are a precise "done to you" moment ("check your inbox" instead of telling you, silence after an interview); (2) 33 and 31 words, "But" line <=5 words, CTA names the person doing it. 6.5s and 6.2s.
