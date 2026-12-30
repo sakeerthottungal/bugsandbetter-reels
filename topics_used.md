@@ -66,3 +66,5 @@ New Title Without a Raise (Promotion in Name Only), "Other Duties as Assigned" (
 Probation Extended Without Feedback, Training Cancelled for "We Are Busy" (2026-12-28, scheduled 09:00 and 19:30 Dubai; built 12-27 because 12-27 slots were already filled)
 "Do More With Less" (Budget Cuts), Sudden Office Mandate Without a Reason (2026-12-29, scheduled 09:00 and 19:30 Dubai; built 12-28 because 12-28 slots were already filled)
 "Check Your Inbox" (Tasks Given Only by Email), Silence After an Interview (2026-12-30, scheduled 09:00 and 19:30 Dubai; built 12-29 because 12-29 slots were already filled)
+
+New Year Targets With No Budget, Handover With No Notes (2026-12-31, scheduled 09:00 and 19:30 Dubai; built 12-30 because 12-30 slots were already filled)
