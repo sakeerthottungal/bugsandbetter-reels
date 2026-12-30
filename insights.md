@@ -459,3 +459,9 @@ No reel published since 12-10 (Metricool free-plan cap of 20 published posts/mon
 Top by (shares+saves)/reach: "Dumping work at 5 PM" (1,428 views, 987 reach, 5 saves + 1 share, 5.1s). Next: Extra Work 1/103 (146 views), Cancelled 1:1 1/420 (573 views). Bottom (0 saves/shares, lowest views): Surprise Review 110, Rota at 10 PM 134, Hiring Soon 141. Retention column empty.
 Winner trait: a specific moment where a boss hands the viewer something at the wrong time or on the wrong terms; CTA names that person. Weak evidence (one outlier).
 Rules applied today: (1) hooks are a precise "done to you" moment (year-end targets with no budget, a handover with no notes); (2) 35 and 36 words, "But" line <=5 words, CTA names the person doing it.
+
+## 2026-12-30 run 2 (14-day window empty; 30-day window 20 reels, 12-01 to 12-10; built for 2027-01-01)
+Manual re-run. 12-30 09:00 post ERROR "account limit"; 12-30 19:30 and 12-31 (2) PENDING, so today's batch is built for 01-01 (cap should reset then). No new evidence.
+Top by (shares+saves)/reach: "Dumping work at 5 PM" (1,428 views, 987 reach, 5 saves + 1 share, 5.1s). Next: Extra Work 1/103, Cancelled 1:1 1/420. Bottom: Surprise Review 110 views, Rota at 10 PM 134, Hiring Soon 141.
+Winner trait: a specific moment where someone hands the viewer something at the wrong time or on the wrong terms; CTA names that person. Weak evidence.
+Rules applied today: (1) hooks are a precise "done to you" moment (quick call with no agenda, praise saved for the annual review); (2) 41 and 38 words, "But" line <=5 words, CTA names the person doing it. 7.0s and 6.9s.
