@@ -70,3 +70,4 @@ Probation Extended Without Feedback, Training Cancelled for "We Are Busy" (2026-
 New Year Targets With No Budget, Handover With No Notes (2026-12-31, scheduled 09:00 and 19:30 Dubai; built 12-30 because 12-30 slots were already filled)
 "Quick Call" With No Agenda, Praise Saved for the Annual Review (2027-01-01, scheduled 09:00 and 19:30 Dubai; built 12-30 because 12-30 and 12-31 slots were already filled)
 Reorg Sold as an "Exciting Opportunity", Training Your Replacement (2027-01-02, scheduled 09:00 and 19:30 Dubai; built 12-31 because 12-31 and 01-01 slots were already filled)
+Mandatory Fun (Forced Team Events), Unclear Job Scope (2027-01-03, scheduled 09:00 and 19:30 Dubai; built 01-01 because 01-01 and 01-02 slots were already filled)
