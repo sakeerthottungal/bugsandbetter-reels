@@ -477,3 +477,9 @@ No reel published since 12-10 (free-plan cap hit; 12-30 and 12-31 posts ERROR "a
 Top by (shares+saves)/reach: "Dumping work at 5 PM" (1,428 views, 987 reach, 5 saves + 1 share, 5.1s). Next: Extra Work 1/103, Cancelled 1:1 1/420. Bottom (0 saves/shares): Surprise Review 110 views, Rota at 10 PM 134, Hiring Soon 141. Retention column empty.
 Winner trait: a specific moment where someone hands the viewer something at the wrong time or on the wrong terms; CTA names that person. Weak evidence.
 Rules applied today: (1) hooks are a precise "done to you" moment (mandatory fun on weekends, vague job scope that keeps growing); (2) 33 and 33 words, "But" line <=4 words, CTA names the person doing it. 6.5s and 6.4s.
+
+## 2027-01-02 (14-day window 2 reels, both 01-01; built for 2027-01-04)
+Free-plan cap reset: first Jan reels published 01-01 (count this month: 2 of 20). 01-02 (2) and 01-03 (2) PENDING, so today's batch is built for 01-04. Posts under ~24h old: numbers incomplete.
+Top: "Quick call with no agenda" (127 views, 102 reach, 0 saves/shares, 3.99s avg watch). Bottom: "Praise only at annual review" (22 views, 13 reach, 0 saves/shares, 4.02s; posted 15:32, still young). Retention column empty.
+Pattern: the morning post got ~6x the views of the afternoon one; evidence is tiny. Avg watch ~4s on both, so the hook has to land inside 4s and the rest must be short.
+Rules applied today: (1) hooks name a moment that happens to the viewer ("feedback only when things go wrong", goals moved mid-quarter); (2) 33 and 31 words, "But" line <=4 words, CTA names the person doing it. 6.0s and 6.2s.
